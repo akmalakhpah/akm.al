@@ -428,12 +428,15 @@ a.row:hover .row-meta svg { transform: translateX(3px); color: var(--accent); }
 .byline a { color: var(--fg); text-decoration: none; font-weight: 500; }
 .byline a:hover { color: var(--accent); }
 .prose { max-width: 640px; font-size: .9375rem; line-height: 1.7; }
-.prose p, .prose ul { margin-top: .9em; }
+.prose p, .prose ul, .prose ol { margin-top: .9em; }
 .prose > :first-child { margin-top: 0; }
 .prose h2 { margin-top: 2em; font-size: 1.0625rem; scroll-margin-top: calc(var(--head) + 20px); }
-.prose ul { display: grid; gap: .3em; }
+.prose ul, .prose ol { display: grid; gap: .3em; }
 .prose li { position: relative; padding-left: 16px; }
 .prose li::before { content: ""; position: absolute; left: 2px; top: .72em; width: 4px; height: 4px; border-radius: 1px; background: var(--fg-3); }
+.prose ol { counter-reset: prose; }
+.prose ol li { padding-left: 1.5em; counter-increment: prose; }
+.prose ol li::before { content: counter(prose) "."; left: 0; top: 0; width: auto; height: auto; border-radius: 0; background: none; color: var(--fg-3); font-variant-numeric: tabular-nums; }
 .prose .aside { font-size: .875rem; color: var(--fg-3); }
 .anchor { margin-left: 6px; color: var(--fg-3); font-weight: 400; text-decoration: none; opacity: 0; transition: opacity .15s, color .15s; }
 h2:hover .anchor, .anchor:focus-visible { opacity: 1; }

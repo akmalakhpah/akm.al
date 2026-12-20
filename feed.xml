@@ -7,6 +7,31 @@
     <description>Notes on OKRs, AI in education, building for government, and lessons I picked up from other people.</description>
     <language>en-GB</language>
     <item>
+      <title>When building gets cheap, saying no gets expensive</title>
+      <link>https://akm.al/writing/when-building-gets-cheap-saying-no-gets-expensive</link>
+      <guid isPermaLink="true">https://akm.al/writing/when-building-gets-cheap-saying-no-gets-expensive</guid>
+      <description>AI made building fast, so the bottleneck has moved to reviews, product decisions and QA. Saying no early is now the hard part.</description>
+      <content:encoded><![CDATA[<p><strong>TL;DR</strong></p>
+<ul><li>AI made building fast, so the bottleneck has moved from writing code to PR reviews, product decisions, and QA.</li><li>When building is cheap, throwing away unused features should be easy too.</li><li>QA needs to test with real users in their own environment, checking the full flow and value, not only the build spec.</li><li>Say no earlier, set a kill date for new features, and let real usage decide what stays.</li></ul>
+<p>Most of my coding time these days goes into reviewing PRs and sitting with the product team, listening to their ideas, and saying what we should leave out.</p>
+<p>My senior engineers are in the same spot. A big part of their week goes into reviewing code written by the product and design team.</p>
+<p>In our biweekly product development cycle, the bottleneck has moved to quality review by the QA team. Because building is fast now, a lot more work reaches review than before, and saying no early has become one of the most important parts of the job.</p>
+<h2>Why it is hard to throw things away</h2>
+<p>Before this, building took a lot of time and effort. Teams kept adding new features and got emotionally attached to what they built. Removing something felt wasteful.</p>
+<p>Now building is cheap, so throwing something away should be easy too, even a complete feature or module.</p>
+<p>We simplified Pandai. We had features that users were not really using, so we cut them back to make it simpler and faster for users to get the real value from Pandai.</p>
+<p>The hardest part was letting go of personal attachment to things we built. The answer should come from users: what they use, how they use it, and how often they come back to it. Regular testing keeps us honest about whether something actually helps them.</p>
+<h2>What other teams are seeing</h2>
+<p>I watched Y Combinator’s <a href="https://www.youtube.com/watch?v=y1-9yeYLJUo">The Rise Of AI Coworkers</a>. Lauren Tan ships around 4,000 PRs a month with AI coworkers, and engineers walk into product discussions saying they already have a PR ready from the weekend. If you merge everything just because someone built it, the product turns into a mix of random side projects. They called it a “Frankensteiny” product.</p>
+<p>Addy Osmani wrote something similar in <a href="https://x.com/addyosmani/status/2128026328871952420">Your Ambition is your Agent’s Bottleneck</a>: “Code is cheap. Promises aren’t.” His rule is to set the success metric and a kill date before an experiment ships, so cutting misses is normal.</p>
+<h2>QA has to move closer to real users</h2>
+<p>When more features ship every cycle, checking a build against the spec is no longer enough. A feature can pass every test case on paper and still make the product harder to use.</p>
+<p>QA needs to work with real users and watch how they actually use what was built, in their own environment. That is how you see if they get the flow right and reach real value fast, instead of feeling like they are jumping from one Frankensteiny feature to another with no clear flow connecting them.</p>
+<h2>What you can do in your next cycle</h2>
+<ol><li><strong>Say no before QA sees it.</strong> Review ideas with the product and design team before they get built, so senior engineers and QA spend their time on work that matters.</li><li><strong>Have QA test with real users in their own environment.</strong> Do not stop at checking against the build spec. Watch whether users get the flow and reach real value fast.</li><li><strong>Treat new features as experiments.</strong> Be ready to drop a whole feature or module if users ignore it. Do not keep something around just because it already works.</li><li><strong>Set a usage check and a kill date up front.</strong> Before merging, write down how you will know users actually get value from it, and pick a date to review or remove it.</li><li><strong>Check real usage every cycle.</strong> Look at what users use, how they use it, and how frequently they use it, instead of tracking how many PRs or features shipped.</li></ol>
+<p>Building fast is easy now. Keeping a product simple and coherent for real users is the hard part. Saying no early, watching real users use the product in their own environment, and being willing to cut what they ignore is what keeps the product useful.</p>]]></content:encoded>
+    </item>
+    <item>
       <title>I met OKRs at Intel</title>
       <link>https://akm.al/writing/i-met-okrs-at-intel</link>
       <guid isPermaLink="true">https://akm.al/writing/i-met-okrs-at-intel</guid>
