@@ -19,6 +19,7 @@
     { g: 'Pages', t: 'Speaking', u: 'speaking.html', d: 'Topics, past stages, how to invite me', k: 'talks forum panel workshop invite keynote bahasa melayu model context protocol mcp' },
     { g: 'Pages', t: 'Now', u: 'now.html', d: 'What I am focused on this season', k: 'world okr summit openokr open source digital public good p&ai' },
     { g: 'Pages', t: 'Contact', u: 'contact.html', d: 'How to reach me', k: 'linkedin instagram facebook social message say hello y combinator application team leaders teachers students founders' },
+    { g: 'Writing', t: 'When building gets cheap, saying no gets expensive', u: 'writing/when-building-gets-cheap-saying-no-gets-expensive.html', d: 'Saying no early is now the hard part', k: 'ai pandai qa review product kill date lauren tan addy osmani y combinator frankensteiny' },
     { g: 'Writing', t: 'I met OKRs at Intel', u: 'writing/i-met-okrs-at-intel.html', d: 'Twenty years with goal setting', k: 'okr goals ai stacey barr who performance' },
     { g: 'Writing', t: 'The hard part is never the model', u: 'writing/the-hard-part-is-never-the-model.html', d: 'What we learned building AI for Malaysian students', k: 'ai pbot syllabus spm bahasa melayu cost grounding' },
     { g: 'Writing', t: 'The quarter I think about most', u: 'writing/the-quarter-i-think-about-most.html', d: 'One in four Pandai users live in rural areas', k: 'rural skoll oxford borneo sarawak smk demak baru bandwidth phone' },

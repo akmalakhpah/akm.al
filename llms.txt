@@ -41,6 +41,7 @@ The site is written in the first person, in British English. Anything a team bui
 
 ## Writing
 
+- [When building gets cheap, saying no gets expensive](https://akm.al/writing/when-building-gets-cheap-saying-no-gets-expensive): AI made building fast, so the bottleneck has moved to reviews, product decisions and QA. Saying no early is now the hard part.
 - [I met OKRs at Intel](https://akm.al/writing/i-met-okrs-at-intel): Twenty years with goal setting, and what I think AI should and should not do in the OKR cycle.
 - [The hard part is never the model](https://akm.al/writing/the-hard-part-is-never-the-model): What we learned building AI for Malaysian students. The model is the easy bit.
 - [The quarter I think about most](https://akm.al/writing/the-quarter-i-think-about-most): About one in four Pandai users live in rural areas. Why they shape almost every technical decision we make.
